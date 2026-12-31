@@ -1,0 +1,3 @@
+# Required for embedded still frames in the single HTML report.
+Pillow>=10.0,<12
+imageio-ffmpeg>=0.5,<1
