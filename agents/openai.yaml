@@ -1,4 +1,0 @@
-interface:
-  display_name: "秋拾·短片诊断"
-  short_description: "按片型找出问题，并给出带截图的剪辑改法。"
-  default_prompt: "用 $qiushi-ai-short-video-diagnosis 调用短片诊断 Skill 审看片子，按片型、配乐建议、镜头组给出综合剪辑指导，只交付一份完整 HTML。"
